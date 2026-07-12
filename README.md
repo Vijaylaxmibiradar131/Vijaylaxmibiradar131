@@ -1,16 +1,151 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Vijaylaxmi Biradar</h1>
 
-<!--
-**Vijaylaxmibiradar131/Vijaylaxmibiradar131** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Python Full Stack Developer | AI & Machine Learning Enthusiast | Problem Solver
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://github.com/Vijaylaxmibiradar131">
+    <img src="https://komarev.com/ghpvc/?username=Vijaylaxmibiradar131&label=Profile%20Views&color=0e75b6&style=flat" />
+  </a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👩‍💻 About Me
+
+- 🎓 B.E. Graduate
+- 🌱 Currently learning **Python Full Stack Development**
+- 🤖 Passionate about **Artificial Intelligence & Machine Learning**
+- 💻 Building real-world web applications with **Flask**
+- 🚀 Interested in Backend Development and AI-powered applications
+- 📍 Bangalore, India
+- 🎯 Goal: Become a Software Engineer and build impactful products
+
+---
+
+## 🚀 Tech Stack
+
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,html,css,js" />
+</p>
+
+### Frameworks & Libraries
+
+<p>
+<img src="https://skillicons.dev/icons?i=flask,react,nodejs" />
+</p>
+
+### Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql" />
+</p>
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+---
+
+# 🚀 Featured Projects
+
+### 🛒 Flask E-commerce Project
+
+✔ User Login & Signup
+
+✔ Product Listing
+
+✔ Shopping Cart
+
+✔ Checkout System
+
+✔ Responsive Design
+
+---
+
+### 🎓 Learning Management System (LMS)
+
+- Student Dashboard
+- Authentication
+- Course Management
+
+---
+
+### 🌦 Weather App
+
+- Live Weather Information
+- API Integration
+- Responsive UI
+
+---
+
+### 🎬 Netflix Clone
+
+- Modern Landing Page
+- HTML & CSS
+- Responsive Design
+
+---
+
+## 📈 GitHub Stats
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Vijaylaxmibiradar131&show_icons=true&theme=tokyonight"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vijaylaxmibiradar131&layout=compact&theme=tokyonight"/>
+
+</p>
+
+---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Vijaylaxmibiradar131&theme=tokyonight"/>
+
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Vijaylaxmibiradar131&theme=algolia&row=1"/>
+
+</p>
+
+---
+
+## 📊 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vijaylaxmibiradar131&theme=tokyo-night"/>
+
+</p>
+
+---
+
+## 📫 Connect with Me
+
+- 📧 Email: your-email@example.com
+- 💼 LinkedIn: https://linkedin.com/in/your-linkedin
+- 🌐 GitHub: https://github.com/Vijaylaxmibiradar131
+
+---
+
+## 💬 Quote
+
+> **"Every expert was once a beginner. Keep learning, keep building, and never stop improving." 🚀**
+
+---
+
+⭐ If you like my projects, consider giving them a ⭐.
