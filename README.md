@@ -52,44 +52,88 @@ Python Full Stack Developer | AI & Machine Learning Enthusiast | Problem Solver
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
+
+### 🎓 Placement Readiness Platform (PRP)
+🔗 GitHub: https://github.com/Vijaylaxmibiradar131/Placement-Readiness-Platform
+
+✔ Student Registration & Login System  
+✔ Placement Tracking Dashboard  
+✔ Skill Assessment & Readiness Score  
+✔ Resume Upload Feature  
+✔ Job Recommendation Module  
+✔ Application Tracking System  
+✔ Built using Flask, SQLite, HTML, CSS, JavaScript  
+
+**Tech Stack:**  
+Python • Flask • SQLite • HTML • CSS • JavaScript  
+
+
+---
+
+### 🤖 Anomaly Detection Exam Hall System
+🔗 GitHub: https://github.com/Vijaylaxmibiradar131/Anomaly-Detection-Exam-Hall
+
+✔ AI-based Classroom Monitoring System  
+✔ Detects Suspicious Exam Activities  
+✔ CNN-based Behavior Classification  
+✔ Real-time Video Analysis  
+✔ Automated Alert Generation  
+✔ Dataset Creation & Model Training  
+
+**Tech Stack:**  
+Python • TensorFlow • CNN • OpenCV • Streamlit  
+
+
+---
 
 ### 🛒 Flask E-commerce Project
+🔗 GitHub: https://github.com/Vijaylaxmibiradar131/Flask-Ecommerce-Project
 
-✔ User Login & Signup
+✔ User Login & Signup  
+✔ Product Listing  
+✔ Shopping Cart  
+✔ Checkout System  
+✔ Responsive Design  
 
-✔ Product Listing
+**Tech Stack:**  
+Python • Flask • SQLite • HTML • CSS  
 
-✔ Shopping Cart
-
-✔ Checkout System
-
-✔ Responsive Design
 
 ---
 
 ### 🎓 Learning Management System (LMS)
 
-- Student Dashboard
-- Authentication
-- Course Management
+✔ Student Dashboard  
+✔ Authentication  
+✔ Course Management  
+
+**Tech Stack:**  
+Python • Flask • SQLite  
+
 
 ---
 
 ### 🌦 Weather App
 
-- Live Weather Information
-- API Integration
-- Responsive UI
+✔ Live Weather Information  
+✔ API Integration  
+✔ Responsive UI  
+
+**Tech Stack:**  
+JavaScript • API • HTML • CSS  
+
 
 ---
 
 ### 🎬 Netflix Clone
 
-- Modern Landing Page
-- HTML & CSS
-- Responsive Design
+✔ Modern Landing Page  
+✔ Responsive Design  
+✔ HTML & CSS  
 
+**Tech Stack:**  
+HTML • CSS
 ---
 
 ## 📈 GitHub Stats
