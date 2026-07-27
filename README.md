@@ -7,11 +7,11 @@ B.E. AI & ML Graduate | Python Full Stack Learner | Building Web & AI Projects �
 
 🎓 B.E. Graduate in Artificial Intelligence & Machine Learning  
 🌱 Currently learning Python Full Stack Development  
-🤖 Exploring Artificial Intelligence & Machine Learning technologies
+🤖 Exploring Artificial Intelligence & Machine Learning technologies  
 💻 Building real-world web applications using Flask  
 🚀 Interested in Backend Development and AI-powered applications  
 📍 Bangalore, India  
-🎯 Goal: Become a Software Engineer and build impactful products  
+🎯 Goal: Become a Software Engineer and build impactful products 
 
 
 ---
