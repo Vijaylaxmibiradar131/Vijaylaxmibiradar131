@@ -18,39 +18,53 @@
 
 # 🚀 Tech Stack
 
+
 ## 💻 Languages
 
-🐍 Python  
-☕ Java  
-🌐 JavaScript  
-🗄 SQL  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 
 ## ⚙️ Frameworks & Libraries
 
-Flask  
-React.js  
-TensorFlow  
-OpenCV  
-Streamlit  
-NumPy  
-Pandas  
+![Flask](https://img.shields.io/badge/Flask-black?style=for-the-badge&logo=flask)
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow)
+
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv)
+
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit)
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
 
 
 ## 🗃 Databases
 
-SQLite  
-MySQL  
-Oracle Database  
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite)
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
+
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle)
 
 
 ## 🛠 Tools
 
-Git  
-GitHub  
-VS Code  
-Jupyter Notebook  
-Postman  
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
+
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode)
+
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter)
+
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman)
 
 
 ---
@@ -73,7 +87,7 @@ https://github.com/Vijaylaxmibiradar131/Placement-Readiness-Platform
 ✔ Database Integration  
 
 
-### Tech Stack:
+**Tech Stack:**  
 Python • Flask • SQLite • HTML • CSS • JavaScript  
 
 
@@ -93,7 +107,7 @@ https://github.com/Vijaylaxmibiradar131/Anomaly-Detection-Exam-Hall
 ✔ Dataset Creation & Model Training  
 
 
-### Tech Stack:
+**Tech Stack:**  
 Python • TensorFlow • CNN • OpenCV • Streamlit  
 
 
@@ -112,7 +126,7 @@ https://github.com/Vijaylaxmibiradar131/Flask-Ecommerce-Project
 ✔ Responsive Design  
 
 
-### Tech Stack:
+**Tech Stack:**  
 Python • Flask • SQLite • HTML • CSS  
 
 
@@ -120,14 +134,13 @@ Python • Flask • SQLite • HTML • CSS
 
 ## 🎓 Learning Management System (LMS)
 
-
 ✔ Student Dashboard  
 ✔ Authentication System  
 ✔ Course Management  
 ✔ Database Integration  
 
 
-### Tech Stack:
+**Tech Stack:**  
 Python • Flask • SQLite  
 
 
@@ -135,13 +148,12 @@ Python • Flask • SQLite
 
 ## 🌦 Weather App
 
-
 ✔ Live Weather Information  
 ✔ API Integration  
 ✔ Responsive User Interface  
 
 
-### Tech Stack:
+**Tech Stack:**  
 JavaScript • API • HTML • CSS  
 
 
@@ -149,13 +161,12 @@ JavaScript • API • HTML • CSS
 
 ## 🎬 Netflix Clone
 
-
 ✔ Modern Landing Page  
 ✔ Responsive Design  
 ✔ User Interface Design  
 
 
-### Tech Stack:
+**Tech Stack:**  
 HTML • CSS  
 
 
@@ -176,14 +187,7 @@ HTML • CSS
 # 🏆 GitHub Trophies
 
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Vijaylaxmibiradar131&theme=radical)
-
-
-# 📊 Contribution Graph
-
-
-![Vijaylaxmi's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Vijaylaxmibiradar131&theme=react-dark)
-
+![GitHub Trophy](https://github-profile-trophy.vercel.app/?username=Vijaylaxmibiradar131&theme=radical)
 
 
 ---
@@ -193,8 +197,10 @@ HTML • CSS
 
 📧 Email: vijaylaxmibiradar131@gmail.com  
 
+
 💼 LinkedIn:  
-https://www.linkedin.com/in/vijaylaxmi-biradar-66414b387/  
+https://www.linkedin.com/in/vijaylaxmi-biradar-66414b387/
+
 
 🌐 GitHub:  
 https://github.com/Vijaylaxmibiradar131
@@ -207,4 +213,4 @@ https://github.com/Vijaylaxmibiradar131
 > "Every expert was once a beginner. Keep learning, keep building, and never stop improving." 🚀
 
 
-⭐ If you like my projects, consider giving them a ⭐.
+⭐ If you like my projects, consider giving them a ⭐
