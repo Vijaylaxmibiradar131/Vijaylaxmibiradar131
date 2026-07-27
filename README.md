@@ -1,61 +1,68 @@
-<h1 align="center">Hi 👋, I'm Vijaylaxmi Biradar</h1>
+# Hi 👋, I'm Vijaylaxmi Biradar
 
-<h3 align="center">
-Python Full Stack Developer | AI & Machine Learning Enthusiast | Problem Solver
-</h3>
+### Python Full Stack Developer | AI & Machine Learning Enthusiast | Problem Solver 🚀
 
-<p align="center">
-  <a href="https://github.com/Vijaylaxmibiradar131">
-    <img src="https://komarev.com/ghpvc/?username=Vijaylaxmibiradar131&label=Profile%20Views&color=0e75b6&style=flat" />
-  </a>
-</p>
-
----
 
 ## 👩‍💻 About Me
 
-- 🎓 B.E. Graduate
-- 🌱 Currently learning **Python Full Stack Development**
-- 🤖 Passionate about **Artificial Intelligence & Machine Learning**
-- 💻 Building real-world web applications with **Flask**
-- 🚀 Interested in Backend Development and AI-powered applications
-- 📍 Bangalore, India
-- 🎯 Goal: Become a Software Engineer and build impactful products
+🎓 B.E. Graduate in Artificial Intelligence & Machine Learning  
+🌱 Currently learning Python Full Stack Development  
+🤖 Passionate about Artificial Intelligence & Machine Learning  
+💻 Building real-world web applications using Flask  
+🚀 Interested in Backend Development and AI-powered applications  
+📍 Bangalore, India  
+🎯 Goal: Become a Software Engineer and build impactful products  
+
 
 ---
 
-## 🚀 Tech Stack
+# 🚀 Tech Stack
 
-### Languages
+## 💻 Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,html,css,js" />
-</p>
+🐍 Python  
+☕ Java  
+🌐 JavaScript  
+🗄 SQL  
 
-### Frameworks & Libraries
 
-<p>
-<img src="https://skillicons.dev/icons?i=flask,react,nodejs" />
-</p>
+## ⚙️ Frameworks & Libraries
 
-### Databases
+Flask  
+React.js  
+TensorFlow  
+OpenCV  
+Streamlit  
+NumPy  
+Pandas  
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql" />
-</p>
 
-### Tools
+## 🗃 Databases
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
+SQLite  
+MySQL  
+Oracle Database  
+
+
+## 🛠 Tools
+
+Git  
+GitHub  
+VS Code  
+Jupyter Notebook  
+Postman  
+
 
 ---
 
-## 🚀 Featured Projects
+# 🚀 Featured Projects
 
-### 🎓 Placement Readiness Platform (PRP)
-🔗 GitHub: https://github.com/Vijaylaxmibiradar131/Placement-Readiness-Platform
+
+## 🎓 Placement Readiness Platform (PRP)
+
+🔗 GitHub:  
+https://github.com/Vijaylaxmibiradar131/Placement-Readiness-Platform
+
 
 ✔ Student Registration & Login System  
 ✔ Placement Tracking Dashboard  
@@ -63,16 +70,20 @@ Python Full Stack Developer | AI & Machine Learning Enthusiast | Problem Solver
 ✔ Resume Upload Feature  
 ✔ Job Recommendation Module  
 ✔ Application Tracking System  
-✔ Built using Flask, SQLite, HTML, CSS, JavaScript  
+✔ Database Integration  
 
-**Tech Stack:**  
+
+### Tech Stack:
 Python • Flask • SQLite • HTML • CSS • JavaScript  
 
 
 ---
 
-### 🤖 Anomaly Detection Exam Hall System
-🔗 GitHub: https://github.com/Vijaylaxmibiradar131/Anomaly-Detection-Exam-Hall
+## 🤖 Anomaly Detection Exam Hall System
+
+🔗 GitHub:  
+https://github.com/Vijaylaxmibiradar131/Anomaly-Detection-Exam-Hall
+
 
 ✔ AI-based Classroom Monitoring System  
 ✔ Detects Suspicious Exam Activities  
@@ -81,14 +92,18 @@ Python • Flask • SQLite • HTML • CSS • JavaScript
 ✔ Automated Alert Generation  
 ✔ Dataset Creation & Model Training  
 
-**Tech Stack:**  
+
+### Tech Stack:
 Python • TensorFlow • CNN • OpenCV • Streamlit  
 
 
 ---
 
-### 🛒 Flask E-commerce Project
-🔗 GitHub: https://github.com/Vijaylaxmibiradar131/Flask-Ecommerce-Project
+## 🛒 Flask E-commerce Project
+
+🔗 GitHub:  
+https://github.com/Vijaylaxmibiradar131/Flask-Ecommerce-Project
+
 
 ✔ User Login & Signup  
 ✔ Product Listing  
@@ -96,100 +111,100 @@ Python • TensorFlow • CNN • OpenCV • Streamlit
 ✔ Checkout System  
 ✔ Responsive Design  
 
-**Tech Stack:**  
+
+### Tech Stack:
 Python • Flask • SQLite • HTML • CSS  
 
 
 ---
 
-### 🎓 Learning Management System (LMS)
+## 🎓 Learning Management System (LMS)
+
 
 ✔ Student Dashboard  
-✔ Authentication  
+✔ Authentication System  
 ✔ Course Management  
+✔ Database Integration  
 
-**Tech Stack:**  
+
+### Tech Stack:
 Python • Flask • SQLite  
 
 
 ---
 
-### 🌦 Weather App
+## 🌦 Weather App
+
 
 ✔ Live Weather Information  
 ✔ API Integration  
-✔ Responsive UI  
+✔ Responsive User Interface  
 
-**Tech Stack:**  
+
+### Tech Stack:
 JavaScript • API • HTML • CSS  
 
 
 ---
 
-### 🎬 Netflix Clone
+## 🎬 Netflix Clone
+
 
 ✔ Modern Landing Page  
 ✔ Responsive Design  
-✔ HTML & CSS  
+✔ User Interface Design  
 
-**Tech Stack:**  
-HTML • CSS
----
 
-## 📈 GitHub Stats
+### Tech Stack:
+HTML • CSS  
 
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Vijaylaxmibiradar131&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vijaylaxmibiradar131&layout=compact&theme=tokyonight"/>
-
-</p>
 
 ---
 
-## 🔥 GitHub Streak
+# 📈 GitHub Stats
 
-<p align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Vijaylaxmibiradar131&theme=tokyonight"/>
+![Vijaylaxmi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vijaylaxmibiradar131&show_icons=true&theme=radical)
 
-</p>
 
----
+# 🔥 GitHub Streak
 
-## 🏆 GitHub Trophies
 
-<p align="center">
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Vijaylaxmibiradar131&theme=radical)
 
-<img src="https://github-profile-trophy.vercel.app/?username=Vijaylaxmibiradar131&theme=algolia&row=1"/>
 
-</p>
+# 🏆 GitHub Trophies
 
----
 
-## 📊 Contribution Graph
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Vijaylaxmibiradar131&theme=radical)
 
-<p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vijaylaxmibiradar131&theme=tokyo-night"/>
+# 📊 Contribution Graph
 
-</p>
+
+![Vijaylaxmi's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Vijaylaxmibiradar131&theme=react-dark)
+
+
 
 ---
 
-## 📫 Connect with Me
+# 📫 Connect With Me
 
-- 📧 Email: your-email@example.com
-- 💼 LinkedIn: https://linkedin.com/in/your-linkedin
-- 🌐 GitHub: https://github.com/Vijaylaxmibiradar131
+
+📧 Email: vijaylaxmibiradar131@gmail.com  
+
+💼 LinkedIn: Add your LinkedIn profile link  
+
+🌐 GitHub:  
+https://github.com/Vijaylaxmibiradar131
+
+
 
 ---
 
-## 💬 Quote
+# 💬 Quote
 
-> **"Every expert was once a beginner. Keep learning, keep building, and never stop improving." 🚀**
+> "Every expert was once a beginner. Keep learning, keep building, and never stop improving." 🚀
 
----
 
 ⭐ If you like my projects, consider giving them a ⭐.
