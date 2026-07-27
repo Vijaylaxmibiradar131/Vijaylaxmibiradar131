@@ -1,6 +1,6 @@
 # Hi 👋, I'm Vijaylaxmi Biradar
 
-### Python Full Stack Developer | AI & Machine Learning Enthusiast | Problem Solver 🚀
+B.E. AI & ML Graduate | Python Full Stack Learner | Building Web & AI Projects 🚀
 
 
 ## 👩‍💻 About Me
