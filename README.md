@@ -7,7 +7,7 @@ B.E. AI & ML Graduate | Python Full Stack Learner | Building Web & AI Projects �
 
 🎓 B.E. Graduate in Artificial Intelligence & Machine Learning  
 🌱 Currently learning Python Full Stack Development  
-🤖 Passionate about Artificial Intelligence & Machine Learning  
+🤖 Exploring Artificial Intelligence & Machine Learning technologies
 💻 Building real-world web applications using Flask  
 🚀 Interested in Backend Development and AI-powered applications  
 📍 Bangalore, India  
@@ -80,7 +80,7 @@ https://github.com/Vijaylaxmibiradar131/Placement-Readiness-Platform
 ✔ Placement Tracking Dashboard  
 ✔ Skill Assessment & Readiness Score  
 ✔ Resume Upload Feature  
-✔ Job Recommendation Module  
+✔ Job Recommendation Feature 
 ✔ Application Tracking System  
 ✔ Database Integration  
 
@@ -100,7 +100,7 @@ https://github.com/Vijaylaxmibiradar131/Anomaly-Detection-Exam-Hall
 ✔ AI-based Classroom Monitoring System  
 ✔ Detects Suspicious Exam Activities  
 ✔ CNN-based Behavior Classification  
-✔ Real-time Video Analysis  
+✔ Video-based Activity Analysis
 ✔ Automated Alert Generation  
 ✔ Dataset Creation & Model Training  
 
@@ -172,21 +172,17 @@ HTML • CSS
 
 # 📈 GitHub Stats
 
-
 ![Vijaylaxmi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vijaylaxmibiradar131&show_icons=true&theme=radical)
 
 
 # 🔥 GitHub Streak
 
-
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Vijaylaxmibiradar131&theme=radical)
 
 
-# 🏆 GitHub Trophies
-
+# 🏆 GitHub Trophy
 
 ![GitHub Trophy](https://github-profile-trophy.vercel.app/?username=Vijaylaxmibiradar131&theme=radical)
-
 
 ---
 
