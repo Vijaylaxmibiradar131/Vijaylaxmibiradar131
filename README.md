@@ -193,11 +193,11 @@ HTML • CSS
 
 📧 Email: vijaylaxmibiradar131@gmail.com  
 
-💼 LinkedIn: Add your LinkedIn profile link  
+💼 LinkedIn:  
+https://www.linkedin.com/in/vijaylaxmi-biradar-66414b387/  
 
 🌐 GitHub:  
 https://github.com/Vijaylaxmibiradar131
-
 
 
 ---
